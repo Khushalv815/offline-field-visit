@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Field Visits",
+    "slug": "field-visits",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "com.example.fieldvisits" },
+    "android": { "package": "com.example.fieldvisits" },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pick a photo of the shop front to attach to a visit.",
+          "cameraPermission": "Take a photo of the shop front to attach to a visit."
+        }
+      ]
+    ]
+  }
+}
